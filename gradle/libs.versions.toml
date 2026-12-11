@@ -1,12 +1,14 @@
 [versions]
-agp = "9.4.1"
+agp = "9.5.3"
+# AGP built-in Kotlin compiler is 2.2.0 and reads metadata up to 2.3;
+# kotlin-stdlib/test must stay on 2.3.x here (Enclave applies KGP 2.4.21).
 kotlin = "2.3.21"
-ksp = "2.3.6"
-coreKtx = "1.18.0"
+ksp = "2.3.15"
+coreKtx = "1.19.1"
 coroutinesVersion = "1.11.0"
 coroutinesTestVersion = "1.11.0"
-hilt = "2.59.2"
-junitJupiterVersion = "6.1.0"
+hilt = "2.61"
+junitJupiterVersion = "6.1.3"
 javaxInject = "1"
 turbineVersion = "1.2.1"
 
